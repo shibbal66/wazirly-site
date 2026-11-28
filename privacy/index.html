@@ -187,6 +187,28 @@ requests (see <a href="#cloud">Cloud features</a>).</p>
 <p>You can see, edit, pause or delete any of it in Profile &rarr; Reply memory. Deleting your account deletes all
 of it.</p>
 
+<h2 id="family-alerts">Family alerts (optional)</h2>
+<p>In versions from 0.5.7, a family member can get alerts from your Wazirly. It starts on your phone: in Profile
+&rarr; Family contact you get a code and give it to up to two people. When they enter it in Wazirly on their phone
+(Profile &rarr; Alerts from family), their phone is linked to yours. A code works once and expires after 24 hours.</p>
+<p>Once a phone is linked:</p>
+<ul>
+  <li>after each Scam check on your phone, Wazirly's server receives its result (strong, some or no warning signs)
+    and, when the check named them, the kind of scam and the stage it had reached. Never the message, the screen, the
+    app, your contacts or anything you typed. The server counts your checks for the week;</li>
+  <li>when a check finds strong warning signs, each linked phone gets a notification with that result, the kind of
+    scam and its stage, at most once every 10 minutes and 5 times a day. On Sundays it gets how many messages you
+    checked that week and how many had warning signs;</li>
+  <li>the name and number shown on the linked phone are the ones the family member typed or picked there. They stay
+    on their phone and are never sent to Wazirly's server.</li>
+</ul>
+<p>To do this, Wazirly's server keeps: the link between the two phones' Wazirly identifiers (random identifiers,
+which may belong to phones that never signed in), each linked phone's notification token from Firebase Cloud
+Messaging (deleted after 270 days without use), an open code (deleted after 24 hours), and the weekly counts
+(deleted after 8 weeks). Google Firebase delivers the notifications.</p>
+<p>Either of you can stop it at any time: on your phone in Profile &rarr; Family contact, or on theirs in Profile
+&rarr; Alerts from family. Delete my data and Delete account remove your links, codes, counts and token.</p>
+
 <h2 id="risky-messages">Warn me about risky messages (optional)</h2>
 <p>In versions from 0.5.7 you can turn on "Warn me about risky messages" in Profile. It is off until you turn it on,
 and the page explains it before Android asks you to allow notification access. When it's on:</p>
