@@ -47,7 +47,7 @@ Each guide cites its sources (FTC, FBI IC3, UK Finance, the Canadian Anti-Fraud 
 
 Where to report, in one line each: US, ReportFraud.ftc.gov and ic3.gov, scam texts to 7726; UK, Report Fraud (reportfraud.police.uk, 0300 123 2040; replaced Action Fraud on 4 December 2025) or Police Scotland 101, texts to 7726, emails to report@phishing.gov.uk, 159 for your bank; Canada, the Canadian Anti-Fraud Centre (reportcyberandfraud.canada.ca, 1-888-495-8501); Australia, Scamwatch and ReportCyber, IDCARE 1800 595 160.
 
-What Wazirly's Scam check does today: on any Android screen, when its button is tapped, it gives one of three results (strong warning signs, some warning signs, no warning signs found) with up to three reasons and one line of advice. It never says a message is safe. It reads one screen at a time and can't hear phone calls.
+What Wazirly's Scam check does today: on any Android screen, when its button is tapped, it gives one of three results (strong warning signs, some warning signs, no warning signs found) with up to three reasons and one line of advice. It names the kind of scam, the stage it has reached and what to watch for next, and remembers its earlier checks in the same chat on the phone for 30 days. It never says a message is safe. It reads one screen at a time and can't hear phone calls.
 
 ## Coming in the next update
 
