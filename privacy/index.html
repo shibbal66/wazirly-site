@@ -60,6 +60,11 @@ anything off your phone.</p>
     found (see <a href="#cloud">Cloud features</a>) and the day. It is kept
     under a scrambled code made from the chat's name or number, never the name, the number or any message, and older
     checks are deleted after 30 days;</li>
+  <li>in versions from 0.5.7, the family contact you choose in Profile &rarr; Family contact, if you choose one: the
+    name you want on the buttons and their phone number, picked through Android's contacts screen (Wazirly can't read
+    your other contacts). It is never sent to Wazirly's server. On a Scam check warning, "Call &hellip; first" opens
+    your phone app with their number, and "Send to &hellip;" opens your messages app with a text you can read and send
+    yourself. That text says only the result and the kind of scam, never the message you checked;</li>
   <li>crash reports waiting to be sent (see <a href="#crash-reports">Crash reports</a>).</li>
 </ul>
 <p>While you sign in, it keeps the email you asked a sign-in link for, for up to 24 hours. If reply memory is on
@@ -182,6 +187,25 @@ requests (see <a href="#cloud">Cloud features</a>).</p>
 <p>You can see, edit, pause or delete any of it in Profile &rarr; Reply memory. Deleting your account deletes all
 of it.</p>
 
+<h2 id="risky-messages">Warn me about risky messages (optional)</h2>
+<p>In versions from 0.5.7 you can turn on "Warn me about risky messages" in Profile. It is off until you turn it on,
+and the page explains it before Android asks you to allow notification access. When it's on:</p>
+<ul>
+  <li>Wazirly reads the text of new notifications from these apps only: WhatsApp, WhatsApp Business, Google Messages,
+    Samsung Messages, your phone's own text messages app, Messenger, Facebook, Instagram, Telegram, Signal, Viber,
+    Gmail and Outlook. It ignores every other app's notifications without reading them;</li>
+  <li>it checks that text on your phone with the same fixed rules Scam check uses (for example, whether it asks for a
+    code, money, a gift card or remote access). The text is held in memory only for that check and then dropped. It is
+    not stored, not sent to Wazirly's server or the AI, and not included in crash reports or usage statistics;</li>
+  <li>to avoid repeating itself, it keeps scrambled codes made from the chats and messages it warned about, in memory
+    only (they are gone when the app restarts), never the text itself;</li>
+  <li>if the rules find warning signs, Wazirly shows its own notification naming the signs, never the message or who
+    sent it. Tapping it opens the chat. Nothing from that message goes to the AI unless you then tap Wazirly's button
+    and ask for a Scam check, as described under <a href="#cloud">Cloud features</a>.</li>
+</ul>
+<p>To turn it off, use the same page in Profile, or Android Settings &rarr; Notification access (the name of the
+setting differs between phones).</p>
+
 <h2 id="voice">Voice commands</h2>
 <p>If you tap the microphone, Wazirly listens only while its listening sheet is open, and stops when you finish,
 tap Done or leave the sheet.</p>
@@ -203,14 +227,16 @@ never added to crash reports or to reply memory.</p>
 <p>If you choose "Yes, share" (during setup, on Home, or in Profile &rarr; Privacy), Wazirly sends Google Analytics
 for Firebase short records of how you use the app. For example: that you opened Suggest a reply, that a reply was
 copied and whether it was the first, second or third, which change button you used, how long an answer took,
-whether something failed, which setup step you reached, and your Wazirly settings in general terms (plan, answer
+whether something failed, which setup step you reached, which of Scam check's family buttons you tapped (call, text
+or add someone), whether a risky-message warning was shown or tapped, its first warning sign and whether the tap
+opened the chat or Wazirly, and your Wazirly settings in general terms (plan, answer
 language, whether you're signed in, whether you chose how replies speak for you, whether reply memory is on).
 Google Analytics also records the app version, Android version, phone language, and your country and region, which
 it works out from your network address. Wazirly has turned off the collection of city and device model, Google
 signals, advertising features and data sharing with other Google products, and it turns advertising-ID collection
 off.</p>
 <p>These records never include text or images from your screen, AI answers or replies, anything you type or say,
-contact or chat names, which app you were using, how you chose replies to speak for you, or your advertising ID.
+contact or chat names, your family contact's name or number, which app you were using or a warned message came from, how you chose replies to speak for you, or your advertising ID.
 They're linked to a random identifier for Wazirly on this phone (the Firebase app instance ID), not to your name,
 email address or Wazirly account. Wazirly uses them only to see which features help and where people get stuck.
 They are not used for ads and not sold. To learn how Google uses this data, see
@@ -282,6 +308,9 @@ your consent first. This policy will be updated before ads are added.</p>
   <li><strong>Notifications</strong>: to show that Wazirly is running and let you stop it.</li>
   <li><strong>Microphone</strong>: only after you tap the mic, while Wazirly's listening sheet is open, to turn
     what you say into text.</li>
+  <li><strong>Notification access</strong> (optional, from 0.5.7): only if you turn on "Warn me about risky
+    messages", to check the listed apps' message notifications on your phone, as described
+    <a href="#risky-messages">above</a>.</li>
   <li><strong>Internet</strong>: for cloud features and app services.</li>
 </ul>
 
