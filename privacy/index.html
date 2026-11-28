@@ -206,6 +206,9 @@ of it.</p>
 which may belong to phones that never signed in), each linked phone's notification token from Firebase Cloud
 Messaging (deleted after 270 days without use), an open code (deleted after 24 hours), and the weekly counts
 (deleted after 8 weeks). Google Firebase delivers the notifications.</p>
+<p>If a phone that used family alerts without an account signs in, its links, code, counts and token move to the
+account, so the alerts carry on. If a phone signs out, the server deletes its notification token for that account
+and the alerts pause on that phone until it signs back in; the links stay.</p>
 <p>Either of you can stop it at any time: on your phone in Profile &rarr; Family contact, or on theirs in Profile
 &rarr; Alerts from family. Delete my data and Delete account remove your links, codes, counts and token.</p>
 
