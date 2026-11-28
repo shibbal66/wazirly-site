@@ -3,20 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>An AI phone assistant for parents and grandparents | Wazirly</title>
-<meta name="description" content="If you're the one the family calls for phone help, Wazirly puts a calm second opinion on their phone: a scam check before they tap, replies written for them, and step-by-step help on where to tap. How to set it up once.">
+<title>Put a scam checker on Mum's Android phone | Wazirly</title>
+<meta name="description" content="A scam check on your parent's Android phone that can bring you in: Call Sam first, a heads-up on risky messages, and alerts on your phone. In testing now.">
 <link rel="canonical" href="https://wazirly.com/for-parents/">
 <meta name="theme-color" content="#5E1A63">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Wazirly">
-<meta property="og:title" content="An AI phone assistant for parents and grandparents | Wazirly">
-<meta property="og:description" content="If you're the one the family calls for phone help, Wazirly puts a calm second opinion on their phone: a scam check before they tap, replies written for them, and step-by-step help on where to tap. How to set it up once.">
+<meta property="og:title" content="Put a scam checker on Mum's Android phone | Wazirly">
+<meta property="og:description" content="A scam check on your parent's Android phone that can bring you in: Call Sam first, a heads-up on risky messages, and alerts on your phone. In testing now.">
 <meta property="og:image" content="https://wazirly.com/assets/og.jpg">
 <meta property="og:url" content="https://wazirly.com/for-parents/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/icon-512.png">
 <link rel="stylesheet" href="../assets/site.css">
+<style>
+.shot { margin: 16px 0 28px; }
+.shot img { display: block; width: 100%; max-width: 300px; height: auto; border: 1px solid var(--line); border-radius: 20px; }
+.shot figcaption { margin-top: 8px; color: var(--muted); font-size: 0.9375rem; line-height: 1.45; }
+.shot-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin: 16px 0 28px; }
+.shot-pair .shot { margin: 0; }
+.steps-later { margin-top: 20px; }
+.code-steps .button { display: flex; width: fit-content; margin: 10px 0 4px; }
+@media (max-width: 520px) {
+  .shot-pair { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .shot img { max-width: 280px; }
+}
+</style>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -24,8 +37,8 @@
   {
    "@type": "Article",
    "@id": "https://wazirly.com/for-parents/#article",
-   "headline": "A phone assistant for parents, grandparents, and anyone who calls you for help",
-   "description": "If you're the one the family calls for phone help, Wazirly puts a calm second opinion on their phone: a scam check before they tap, replies written for them, and step-by-step help on where to tap. How to set it up once.",
+   "headline": "Put a scam checker on Mum's phone",
+   "description": "A scam check on your parent's Android phone that can bring you in: Call Sam first, a heads-up on risky messages, and alerts on your phone. In testing now.",
    "url": "https://wazirly.com/for-parents/",
    "datePublished": "2026-11-27",
    "dateModified": "2026-11-28",
@@ -49,6 +62,22 @@
    "mainEntity": [
     {
      "@type": "Question",
+     "name": "Will I see her messages?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. An alert says the result, the kind of scam and its stage, never the message, her screen, the app or who sent it. The text from Send to Sam says what the check found and the kind of scam, and she reads it before she sends it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will it read her messages all the time?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It reads the screen only when she taps its button, and only that screen. If she turns on Warn me about risky messages, coming in the next update, it also reads new notifications from chat and email apps, checks them on her phone by fixed rules and forgets them. Nothing from them is sent."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Does it work on an older phone?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -57,18 +86,18 @@
     },
     {
      "@type": "Question",
-     "name": "Will it read their messages all the time?",
+     "name": "What does it cost?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. It reads the screen only when they tap its button, and only that screen. Pictures are sent only if they agree. Nothing is sold, used for ads or used to train AI, and everything can be deleted at any time."
+      "text": "Testers get everything free, with no card and nothing to cancel, and that includes the family features when the next update reaches them. There are no prices on this site."
      }
     },
     {
      "@type": "Question",
-     "name": "Can I join the waitlist for them?",
+     "name": "Can I join the waitlist for her?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Join with your own email and choose Android; the invite comes to you, and you set it up on their phone. If they use iPhone, choose iPhone and you'll hear first when that changes."
+      "text": "Yes. Join with your own email and choose Android; the invite comes to you, and you set it up on her phone. If you want the family alerts too, you need Wazirly on your own Android phone."
      }
     }
    ]
@@ -80,41 +109,113 @@
 <body>
 <main>
 <a class="brand" href="../"><img src="../assets/icon.svg" alt="" width="44" height="44">Wazirly</a>
-<h1>A phone assistant for parents, grandparents, and anyone who calls you for help</h1>
-<p class="meta">Set it up once on their phone. From the makers of Wazirly, the AI phone assistant for Android.</p>
+<h1>Put a scam checker on Mum's phone</h1>
+<p class="meta">For the one who gets the "is this real?" texts. The family features below are in testing now, and coming in the next update.</p>
 
-<h2 id="the-calls-you-get">The calls you get</h2>
-<p>"Is this text from the bank real?" "How do I send the photo?" "Where has the button gone?" If you're the family's phone support, you know them. The worry isn't the calls you get; it's the one you don't, the day a message looks real enough and you're not there.</p>
+<h2 id="the-texts-you-get">The texts you get</h2>
+<p>"Is this text from the bank real?" "Is this really Royal Mail?" If you're the family's phone support, you know them. The worry is the one she doesn't send you: the day a message looks real enough, and you're not there.</p>
 
-<h2 id="what-wazirly-does-for-them">What Wazirly does for them</h2>
+<h2 id="what-it-does-today">What Wazirly does on her phone today</h2>
+<p>Wazirly is a button that floats over every app on her Android phone. When a message worries her, she taps it and chooses <strong>Scam check</strong>. She gets one of three results in plain words: strong warning signs, some warning signs, or no warning signs found. Then the reasons, the kind of scam and the stage it has reached, and what to do now. It never says a message is safe.</p>
+<p>The same button writes replies for her and shows her where to tap, step by step.</p>
+
+<h2 id="coming-next">Coming in the next update: three ways to bring you in</h2>
+<p>These are in testing now. They aren't in the version you can install today. The screens below are from the version in testing. Your parent picks the name on the buttons; here it's Sam.</p>
+
+<h3>"Call Sam first" and "Send to Sam"</h3>
+<p>On her phone, you're the family contact: she picks you from her contacts in Profile &rarr; Family contact. Your name and number stay on her phone. Then every Scam check that finds strong or some warning signs ends with two buttons.</p>
 <ul>
-  <li><strong>A scam check before they tap.</strong> One button, on every screen, that reads a suspicious text or email and says in plain words what the warning signs are and what to do.</li>
-  <li><strong>Replies written for them.</strong> Three ready answers for any chat, in their tone, in English, Urdu or Roman Urdu.</li>
-  <li><strong>Where do I tap.</strong> They say what they want to do and Wazirly rings the next button, screen by screen, without ever tapping for them.</li>
-  <li><strong>Big, plain answers.</strong> Long emails and bills summarised, screens translated, questions about what's in front of them answered.</li>
+  <li><strong>Call Sam first</strong> opens her phone app with your number ready. Nothing calls by itself.</li>
+  <li><strong>Send to Sam</strong> opens a text to you that she reads before she sends it. It says what the check found and the kind of scam, then "Can you call me?". Never the message itself.</li>
+</ul>
+<figure class="shot">
+  <img src="../assets/screens/scam-call-sam.jpg" alt="A Scam check answer: some warning signs, looks like a family new number scam at the building trust stage, with buttons for Call Sam first and Send to Sam." width="720" height="1202" loading="lazy">
+  <figcaption>A Scam check in the version in testing, with the two family buttons.</figcaption>
+</figure>
+
+<h3>Warn me about risky messages</h3>
+<p>It's off until she turns it on, in Profile. When a WhatsApp, text or email notification shows warning signs, Wazirly shows a quiet notification of its own. Signs like asking for a code, card details or a gift card, money in a hurry, or sharing her screen. The notification names the signs, never the message or who sent it. Tapping it opens the chat, so she can check it with the button.</p>
+<p>The words are checked on her phone by fixed rules, then forgotten. Nothing is sent. An email needs two signs before it warns, so a shop's newsletter stays quiet.</p>
+<figure class="shot">
+  <img src="../assets/screens/risky-messages.jpg" alt="The Warn me about risky messages page: what it reads, that fixed rules check it only on the phone, and that nothing is sent." width="720" height="1704" loading="lazy">
+  <figcaption>The page she turns it on from. It says what it reads before Android asks.</figcaption>
+</figure>
+
+<h3>Alerts on your phone, and a Sunday summary</h3>
+<p>On her phone, Profile &rarr; Family contact gives a code. She sends it to up to two of you. You enter it in Wazirly on your phone, in Profile &rarr; Alerts from family.</p>
+<p>From then on, when a Scam check on her phone finds strong warning signs, your phone shows "Mum: strong warning signs", the kind of scam and the stage it has reached. If you saved her number, the alert has a button to call her. Every Sunday, a summary says how many messages she checked that week, and how many had warning signs. Either of you can stop it at any time.</p>
+<div class="shot-pair">
+  <figure class="shot">
+    <img src="../assets/screens/family-contact.jpg" alt="Her phone, Profile, Family contact: Sam as the name on the buttons, with a number, and below it Alerts on Sam's phone with a six-character code and Send the code to Sam." width="720" height="1896" loading="lazy">
+    <figcaption>Her phone: Family contact, with the code to send you.</figcaption>
+  </figure>
+  <figure class="shot">
+    <img src="../assets/screens/alerts-from-family.jpg" alt="Your phone, Profile, Alerts from family: alerts from Mum are on, with a Stop button, and boxes for a code, her name and her number." width="720" height="1776" loading="lazy">
+    <figcaption>Your phone: Alerts from family, where the code goes.</figcaption>
+  </figure>
+</div>
+
+<h2 id="setup">How setup works</h2>
+<p>Today, on her phone:</p>
+<ol>
+  <li>Install Wazirly and tap Start. While it's in testing, the invite comes to you from the waitlist. Android asks to let Wazirly show its button over other apps, and see the screen when she taps it. Say yes to both.</li>
+  <li>Choose her language: English, Urdu or Roman Urdu.</li>
+  <li>Show her once: open a message, tap the button, choose Scam check.</li>
+</ol>
+<p class="steps-later">When the next update reaches you both:</p>
+<ol>
+  <li>On her phone, open Profile &rarr; Family contact and choose yourself from her contacts.</li>
+  <li>On the same page, tap Get a code, then Send the code. A code works once, within 24 hours.</li>
+  <li>On your phone, open Profile &rarr; Alerts from family. Enter the code and the name you want on the alerts. Her number is optional; it adds the Call button.</li>
+  <li>If she wants the heads-up, open Profile &rarr; Warn me about risky messages on her phone. The page explains it, then Android asks to allow notification access.</li>
+</ol>
+<p>All of it can be undone, from either phone.</p>
+
+<h2 id="what-you-see">What you see, and what you never see</h2>
+<ul>
+  <li><strong>You see</strong> "Mum: strong warning signs", the kind of scam, its stage, and a Call button if you saved her number. At most one alert every 10 minutes, and 5 a day.</li>
+  <li><strong>You see</strong>, on Sundays, how many messages she checked that week and how many had warning signs.</li>
+  <li><strong>You never see</strong> her messages, her screen, which app it was in, who sent it, her contacts or anything she typed.</li>
+  <li><strong>No alert</strong> for some warning signs, or for a check that found none. Those only count in the Sunday summary.</li>
+  <li><strong>The heads-up stays on her phone.</strong> Nothing about it reaches yours.</li>
+</ul>
+<p>A Scam check sends the words on her screen to Wazirly's server and an AI model, as it does today. For alerts, the server also receives each check's result, and the kind of scam and its stage when the check named them. Never the message. What's kept, and for how long, is in the privacy policy: <a href="../privacy/#family-alerts">Family alerts</a> and <a href="../privacy/#risky-messages">Warn me about risky messages</a>.</p>
+
+<h2 id="what-it-cant-do">What it can't do</h2>
+<ul>
+  <li><strong>It can't hear phone calls.</strong> That's why its warnings end with a button to call you.</li>
+  <li><strong>It only knows about a message she checks.</strong> The heads-up helps her notice one, but an alert reaches you only after she taps Scam check.</li>
+  <li><strong>Android hides it in the phone's own Settings</strong>, and some banking apps block it. So she should check a message before she opens her bank's app.</li>
+  <li><strong>Alerts need Wazirly on your phone too</strong>, and Wazirly is only on Android. If you have an iPhone, Call Sam first and Send to Sam still reach you.</li>
+  <li><strong>It's a second opinion, not a guarantee.</strong> It never says a message is safe.</li>
 </ul>
 
-<h2 id="setting-it-up-once">Setting it up once</h2>
-<ul>
-  <li>Install Wazirly from Google Play on their Android phone and tap Start. Android asks to let Wazirly show its button over other apps and see the screen when tapped; say yes to both.</li>
-  <li>Choose their language: English, Urdu or Roman Urdu.</li>
-  <li>Put the button where they'll see it, and show them once: tap it, pick Scam check. That's the whole lesson.</li>
-  <li>It's free to start, with no card. While Wazirly is in early access, testers get Premium free.</li>
-</ul>
-<p>What you get is fewer panicked calls, and the knowledge that the next convincing message meets a second opinion before it meets their bank card.</p>
+<h2 id="code">Got a code from your mum or dad?</h2>
+<p>They'd like your phone to hear when a Scam check on theirs finds strong warning signs. You need Wazirly on your Android phone.</p>
+<ol class="code-steps">
+  <!-- When Wazirly is on Google Play, this one line points there instead. -->
+  <li><strong>Get Wazirly.</strong> It's in testing now, so join the waitlist and we'll email you the tester invite. <a class="button" href="../#join">Join the waitlist</a></li>
+  <li>Open Wazirly, then <strong>Profile &rarr; Alerts from family</strong>.</li>
+  <li>Enter the code and the name you want on the alerts, then tap <strong>Turn on alerts</strong>.</li>
+</ol>
+<p>A code works once, within 24 hours of being made. If it runs out before you're set up, ask them for a new one.</p>
 
 <h2 id="questions">Questions</h2>
+<h3>Will I see her messages?</h3>
+<p>No. An alert says the result, the kind of scam and its stage, never the message, her screen, the app or who sent it. The text from Send to Sam says what the check found and the kind of scam, and she reads it before she sends it.</p>
+<h3>Will it read her messages all the time?</h3>
+<p>No. It reads the screen only when she taps its button, and only that screen. If she turns on Warn me about risky messages, coming in the next update, it also reads new notifications from chat and email apps, checks them on her phone by fixed rules and forgets them. Nothing from them is sent.</p>
 <h3>Does it work on an older phone?</h3>
 <p>Any Android phone with Android 8.0 or newer, which is nearly every Android phone in use today. It isn't on iPhone, because iPhone doesn't let apps show a button over other apps.</p>
-<h3>Will it read their messages all the time?</h3>
-<p>No. It reads the screen only when they tap its button, and only that screen. Pictures are sent only if they agree. Nothing is sold, used for ads or used to train AI, and everything can be deleted at any time.</p>
-<h3>Can I join the waitlist for them?</h3>
-<p>Yes. Join with your own email and choose Android; the invite comes to you, and you set it up on their phone. If they use iPhone, choose iPhone and you'll hear first when that changes.</p>
+<h3>What does it cost?</h3>
+<p>Testers get everything free, with no card and nothing to cancel, and that includes the family features when the next update reaches them. There are no prices on this site.</p>
+<h3>Can I join the waitlist for her?</h3>
+<p>Yes. Join with your own email and choose Android; the invite comes to you, and you set it up on her phone. If you want the family alerts too, you need Wazirly on your own Android phone.</p>
 <div class="card">
-  <p><strong>Try it on your phone.</strong> Wazirly is free to start and in early access on Google Play. Join the waitlist and the link to get in arrives by email.</p>
+  <p><strong>Try it on her phone.</strong> Wazirly is free to start and in early access on Google Play. Join the waitlist and the invite arrives by email. Testers get the family features when the next update reaches them.</p>
   <p><a class="button" href="../#join">Join the waitlist</a></p>
 </div>
-<p class="note">Related: <a href="../">Wazirly home</a> · <a href="../scam-check/">Is this text a scam?</a> · <a href="../scams/">How scams work, step by step</a> · <a href="../where-do-i-tap/">Where do I tap?</a></p>
+<p class="note">Related: <a href="../">Wazirly home</a> · <a href="../scam-check/">Is this text a scam?</a> · <a href="../scams/hi-mum/">The "Hi Mum, new number" scam</a> · <a href="../scams/">How scams work, step by step</a> · <a href="../privacy/#family-alerts">Privacy: family alerts</a></p>
 </main>
 </body>
 </html>
