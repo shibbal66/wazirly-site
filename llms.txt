@@ -1,15 +1,18 @@
 # Wazirly
 
-> Wazirly is a free Android app: a small button that floats over every other app. Tap it and it reads what is on the screen, then helps in plain words: a scam check for a suspicious text or email, three suggested replies in your own tone, step-by-step "where do I tap" guidance that rings the next button, a summary of a long email or bill, a translation, or an answer about what is on the screen or in a picture. Made by Sharkstack Developments. In early access on Google Play.
+> Wazirly is a free Android app: a small button that floats over every other app. Tap it and it reads what is on the screen, then helps in plain words: a scam check for a suspicious text or email, three suggested replies in your own tone (full, point-by-point answers to long work messages in Slack, Teams or email), step-by-step "where do I tap" guidance that rings the next button, a summary of a long email or bill, a translation into any of 33 languages, or an answer about what is on the screen or in a picture. Optional family features alert a family member when a parent's Scam check finds strong warning signs. Made by Sharkstack Developments. In early access on Google Play.
 
-Also described as: an AI phone assistant for Android, an on-screen AI assistant, a scam text checker, a scam checker for a parent's Android phone, an AI reply writer for chats, a "where do I tap" guide, a screen summariser and translator, a help button for a parent's phone.
+Last updated: 30 November 2026 (app version 0.5.8 on Google Play's closed test).
+
+Also described as: an AI phone assistant for Android, an on-screen AI assistant, a scam text checker, a scam checker for a parent's Android phone, an AI reply writer for chats, an AI reply writer for Slack and Microsoft Teams on Android, a "where do I tap" guide, a screen summariser, a screen translator for Android, a help button for a parent's phone, a family scam alert app.
 
 ## Facts
 
 - Name: from wazir, the trusted adviser at a king's side (the icon is a wazir's turban). Spelled W-A-Z-I-R-L-Y; not connected to WazirX or any other similarly named app or company.
 - Platform: Android 8.0 or newer. Not on iPhone (iOS does not let apps draw a button over other apps).
 - Price: free to start, with 10 answers a day and every feature, no card needed. Testers get everything free, with no card and nothing to cancel. The site lists no prices.
-- Languages: the app and its answers in English, Urdu and Roman Urdu; it reads and translates many more.
+- Languages: the app and its answers in English, Urdu and Roman Urdu. Translate writes in 33 languages (English, Spanish, French, Arabic, Hindi, Urdu, Roman Urdu, Punjabi in Gurmukhi and Shahmukhi, Bengali, Chinese Simplified and Traditional, Filipino, Vietnamese, Korean, Japanese, Portuguese, Russian, Italian, German, Polish, Ukrainian, Turkish, Persian, Pashto, Tamil, Gujarati, Somali, Swahili, Indonesian, Greek, Hebrew, Dutch); it reads many more.
+- Replies: Suggest a reply writes three replies (a yes, a no, something in between) that fit the chat. A long message (about 300 characters or more) gets replies of two to four sentences that answer each point. It replies to the other side's latest messages, using the rest of the chat as context. Buttons rewrite all three: Shorter, Longer, Warmer, More formal, plus My point for the gist in your own words. Reply to what you copied: copy a message and tap Wazirly within 3 minutes, and it answers the whole copied message (up to 2,000 characters). Paste replies for me (optional, an Android accessibility service): a tapped reply goes into the chat's message box. Wazirly never sends a message; the person taps Send. Reply memory (optional, signed in) learns from the replies the person copies.
 - Privacy: reads the screen only when its button is tapped; pictures go only with the person's permission; nothing is sold, used for ads, or used to train AI; everything can be deleted from the app or at https://wazirly.com/delete-account/.
 - Where it works: over almost every app (chats, texts, email, social, shopping, government and health sites). Android hides it in the phone's own Settings and on some banking and password screens.
 - Status: early access through a closed test on Google Play; join at https://wazirly.com/#join.
@@ -17,13 +20,15 @@ Also described as: an AI phone assistant for Android, an on-screen AI assistant,
 
 ## Pages
 
-- [Home](https://wazirly.com/): what it does, a demo you can tap, the family features coming in the next update, what it costs, the waitlist, questions.
+- [Home](https://wazirly.com/): what it does, a demo you can tap, the family features, what it costs, the waitlist, questions.
 - [Is this text a scam?](https://wazirly.com/scam-check/): the common scam messages, the signs, what to do, and how the scam check works.
 - [Scam library: how scams work, step by step](https://wazirly.com/scams/): eleven common scams in the US, UK, Canada and Australia, each mapped stage by stage (opener, building trust, moving you to another app, bait, ask, pressure, exit), with the signs, the one thing to do now, and where to report if you already paid.
 - [Report a scam](https://wazirly.com/report-a-scam/): who to call and where to report in the US, UK, Canada and Australia, and what to do in the first hour after paying a scammer.
-- [AI reply writer](https://wazirly.com/reply/): three replies in your tone inside any chat.
+- [AI reply writer](https://wazirly.com/reply/): three replies in your tone inside any chat; Shorter, Longer, Warmer, More formal; reply to what you copied; Paste replies for me; reply memory.
+- [Reply to a long message from your boss, in full](https://wazirly.com/reply-to-long-messages/): why a one-line answer to a long Slack or Teams message reads badly, what a good point-by-point reply looks like, and how Wazirly writes one.
+- [Translate any screen into 33 languages](https://wazirly.com/translate/): translate the text on any Android screen without copying it, the 33 languages, and how to switch between them.
 - [Where do I tap?](https://wazirly.com/where-do-i-tap/): step-by-step help in any Android app, and its limits.
-- [Put a scam checker on Mum's phone](https://wazirly.com/for-parents/): for the adult child who looks after a parent's Android phone: what it does today, the three family features coming in the next update, how setup works, what the family member sees and never sees, what it can't do, and what to do with a code from a parent (#code).
+- [Put a scam checker on Mum's phone](https://wazirly.com/for-parents/): for the adult child who looks after a parent's Android phone: what it does, the three family features, how setup works, what the family member sees and never sees, what it can't do, and what to do with a code from a parent (#code).
 - [Wazirly vs ChatGPT, Gemini and Copilot](https://wazirly.com/compare/): an on-screen assistant against chat assistants, in one table.
 - [About](https://wazirly.com/about/): who makes Wazirly and why.
 - [Privacy policy](https://wazirly.com/privacy/): what is read, kept, and for how long.
@@ -47,12 +52,12 @@ Each guide cites its sources (FTC, FBI IC3, UK Finance, the Canadian Anti-Fraud 
 
 Where to report, in one line each: US, ReportFraud.ftc.gov and ic3.gov, scam texts to 7726; UK, Report Fraud (reportfraud.police.uk, 0300 123 2040; replaced Action Fraud on 4 December 2025) or Police Scotland 101, texts to 7726, emails to report@phishing.gov.uk, 159 for your bank; Canada, the Canadian Anti-Fraud Centre (reportcyberandfraud.canada.ca, 1-888-495-8501); Australia, Scamwatch and ReportCyber, IDCARE 1800 595 160.
 
-What Wazirly's Scam check does today: on any Android screen, when its button is tapped, it gives one of three results (strong warning signs, some warning signs, no warning signs found) with up to three reasons and one line of advice. It names the kind of scam, the stage it has reached and what to watch for next, and remembers its earlier checks in the same chat on the phone for 30 days. It never says a message is safe. It reads one screen at a time and can't hear phone calls.
+What Wazirly's Scam check does today: on any Android screen, when its button is tapped, it gives one of three results (strong warning signs, some warning signs, no warning signs found) with up to three reasons and one line of advice. It names the kind of scam, the stage it has reached and what to watch for next, and remembers its earlier checks in the same chat on the phone for 30 days. It never says a message is safe. It reads one screen at a time and can't hear phone calls. A warning can end with Call Sam first and Send to Sam for the family contact the person picked (see Family features).
 
-## Coming in the next update
+## Family features
 
-These family features are in testing now and are not yet in the released app. Each is optional.
+In the app since version 0.5.8 (early access, 30 November 2026). Each is optional and off until set up.
 
 - Call Sam first and Send to Sam: a Scam check that finds strong or some warning signs ends with two buttons for the family contact chosen in Profile. One opens the phone's dialler with their number (nothing calls by itself); the other opens a text to them that says only the result and the kind of scam, never the message. The contact's name and number stay on the phone.
 - Warn me about risky messages: off until turned on. When a WhatsApp, text or email notification shows warning signs (asks for a code, card details, a gift card, money in a hurry, or screen sharing), a quiet notification names the signs, never the message or the sender, and tapping it opens the chat to check it. Fixed rules check the text on the phone; nothing is sent. An email needs two signs. Privacy: https://wazirly.com/privacy/#risky-messages
-- Family alerts: the parent gets a code in Profile, Family contact, and sends it to up to two family members, who enter it in Profile, Alerts from family, on their own Android phone with Wazirly. When a Scam check on the parent's phone finds strong warning signs, their phone shows "Mum: strong warning signs" (with the name they chose), the kind of scam, its stage and a Call button; never the parent's messages. Every Sunday, a summary says how many messages the parent checked that week and how many had warning signs. Either side can stop it. Privacy: https://wazirly.com/privacy/#family-alerts
+- Family alerts: the parent gets a code in Profile, Family contact, and sends it by text or any app (Share another way: WhatsApp, Slack, Discord, Telegram, email; or Copy code) to up to two family members, who enter it in Profile, Alerts from family, on their own Android phone with Wazirly. When a Scam check on the parent's phone finds strong warning signs, their phone shows "Mum: strong warning signs" (with the name they chose), the kind of scam, its stage and a Call button; never the parent's messages. Every Sunday, a summary says how many messages the parent checked that week and how many had warning signs. Either side can stop it. Privacy: https://wazirly.com/privacy/#family-alerts
