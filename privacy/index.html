@@ -15,7 +15,7 @@
 <main>
 <a class="brand" href="../"><img src="../assets/icon.svg" alt="" width="44" height="44">Wazirly</a>
 <h1>Wazirly Privacy Policy</h1>
-<p class="meta">Last updated: 28 November 2026</p>
+<p class="meta">Last updated: 30 November 2026</p>
 
 <p>Wazirly is an Android app that helps you with whatever is on your screen. You tap a floating button and
 Wazirly reads the screen to explain, translate or suggest what to do. This policy explains what Wazirly
@@ -35,6 +35,14 @@ if you turn it on, your reply memory in your account, so they work on every phon
     your goal, tap Stop, close the panel, or tap Wazirly's button again.</li>
   <li><strong>Text on the screen.</strong> Wazirly reads text from the captured screen using Google ML Kit
     text recognition, which runs entirely on your phone.</li>
+  <li><strong>Text you just copied, for Suggest a reply.</strong> In versions from 0.5.8, when you tap Wazirly's
+    button, it checks whether you copied text in the last 3 minutes, from Android's description of the copy alone
+    (its kind and when it was made), without reading it. If you did, Suggest a reply answers that copied message, so a
+    long message the screen shows only in part is answered whole. Wazirly reads the copied text only when Suggest a
+    reply starts, and Android then shows that Wazirly pasted from your clipboard. It skips copies Wazirly made itself,
+    copies your phone marks as sensitive (such as passwords), and a copy that is only a link or a number. Each copy is
+    used once. The replies say "Replying to what you copied", and "Use the chat instead" answers the screen
+    instead.</li>
   <li><strong>Not the system bars.</strong> In versions after 0.3.0, Wazirly leaves out the status bar (time,
     battery, signal and notification icons) and the navigation bar when it reads or sends the screen.</li>
 </ul>
@@ -43,7 +51,8 @@ if you turn it on, your reply memory in your account, so they work on every phon
 <p>Screen captures are kept in memory only while Wazirly's panel is open for that screen (and, after you copy
 a suggested reply, for up to 30 more seconds so you can reopen the replies), and are then discarded.
 Wazirly does not save screenshots to your phone's storage or gallery. On-device text reading does not send
-anything off your phone.</p>
+anything off your phone. Text you copied that Suggest a reply answers is kept in memory the same way, for that set of
+replies only.</p>
 <p>Wazirly stores a few small things on your phone:</p>
 <ul>
   <li>whether you agreed to the cloud features;</li>
@@ -51,6 +60,7 @@ anything off your phone.</p>
   <li>your reply settings: how suggested replies speak for you, your first name, the language Wazirly answers in,
     and whether replies leave out emoji;</li>
   <li>the language you speak to Wazirly in;</li>
+  <li>in versions from 0.5.8, the language you last picked for Translate;</li>
   <li>small app preferences, for example how many times a tip has been shown;</li>
   <li>your choice about usage statistics and when you made it;</li>
   <li>only if you agreed, the identifier Google Analytics uses and records waiting to be sent;</li>
@@ -110,9 +120,11 @@ the AI. The one <em>Sample screen</em> shown right after setup is answered for r
 <p>Some features need more help than your phone can give, for example a detailed explanation or an image
 description. When you use one of these features, Wazirly sends <strong>only what is needed for that
 request</strong> (the text read from your screen and, if the feature needs it, a smaller copy of the screen
-image, plus what you typed or said: your question, your goal or what you want a reply to say) over an encrypted
+image, plus what you typed or said: your question, your goal or what you want a reply to say, and, for Suggest a
+reply in versions from 0.5.8, the text you copied that it answers, up to 2,000 characters) over an encrypted
 connection to Wazirly's server, which runs on Google Cloud. Each request also includes the language you chose for
-Wazirly's answers, or your phone's language, used only to choose the language of the answer.</p>
+Wazirly's answers, or your phone's language, or for Translate the language you picked to translate into, used only to
+choose the language of the answer.</p>
 <p>"Suggest a reply" also sends your reply settings, if you set them:</p>
 <ul>
   <li>how replies speak for you, so the verbs fit you (for example "aa raha hoon" or "aa rahi hoon");</li>
@@ -137,7 +149,8 @@ question", "Where do I tap?" and "Suggest a reply" when it can't read a chat's t
 it only after you agree to it in the app the first time.</p>
 <ul>
   <li>Requests are not used by Wazirly to build advertising profiles and are not sold.</li>
-  <li>Wazirly's server does not store your screen text, screenshots, typed or spoken questions, or answers. If
+  <li>Wazirly's server does not store your screen text, text you copied, screenshots, typed or spoken questions, or
+    answers. If
     you're signed in, it stores your reply settings (see <a href="#account">Your account</a>) and, only if you turn
     it on, your reply memory (see <a href="#reply-memory">Reply memory</a>).</li>
   <li>To enforce daily limits and prevent abuse, the server keeps daily usage counts linked to a random install
@@ -230,6 +243,24 @@ and the page explains it before Android asks you to allow notification access. W
 </ul>
 <p>To turn it off, use the same page in Profile, or Android Settings &rarr; Notification access (the name of the
 setting differs between phones).</p>
+
+<h2 id="paste">Paste replies for me (optional)</h2>
+<p>In versions from 0.5.8 you can turn on "Paste replies for me" in Profile. It is off until you turn it on, and the
+page explains it before Android's own accessibility settings ask you to allow "Wazirly paste", an accessibility
+service. Android warns that such a service can see your screen and act for you. Wazirly paste does one thing:</p>
+<ul>
+  <li>when you tap one of Wazirly's suggested replies, it puts that reply in the message box of the chat app you're
+    in, in place of what's there, so you can check it and tap Send yourself. It never taps Send or anything else, and
+    never acts at any other time;</li>
+  <li>to find the message box it looks only at the text fields on the screen: whether a field can be typed in, has the
+    keyboard, is a password field, and where it is. It never reads, keeps, logs or sends the text of a field or
+    anything else on your screen, and it never writes into password fields or Wazirly's own windows;</li>
+  <li>nothing it sees leaves your phone. What's on your screen goes to Wazirly's AI only when you tap Wazirly's
+    button, as described under <a href="#cloud">Cloud features</a>;</li>
+  <li>if it can't find a message box, the reply is copied, as it is with Wazirly paste off.</li>
+</ul>
+<p>To turn it off, use the same page in Profile, or Android Settings &rarr; Accessibility &rarr; Wazirly paste (the
+name of the setting differs between phones).</p>
 
 <h2 id="voice">Voice commands</h2>
 <p>If you tap the microphone, Wazirly listens only while its listening sheet is open, and stops when you finish,
@@ -337,6 +368,8 @@ your consent first. This policy will be updated before ads are added.</p>
   <li><strong>Notification access</strong> (optional, from 0.5.7): only if you turn on "Warn me about risky
     messages", to check the listed apps' message notifications on your phone, as described
     <a href="#risky-messages">above</a>.</li>
+  <li><strong>Accessibility service</strong> (optional, from 0.5.8): only if you turn on "Paste replies for me", to
+    put the reply you tap in the chat's message box, as described <a href="#paste">above</a>.</li>
   <li><strong>Internet</strong>: for cloud features and app services.</li>
 </ul>
 
