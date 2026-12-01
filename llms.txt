@@ -59,11 +59,11 @@ What Wazirly's Scam check does today: on any Android screen, when its button is 
 
 Written 1 December 2026; each post links its official sources and names where to report in each country it covers.
 
-- [An AI that can see your screen and help](https://wazirly.com/blog/ai-that-can-see-your-screen/): Gemini, ChatGPT, Copilot and Wazirly on Android: what each sees, when, and which to use for what.
+- [An AI that can see your screen and help](https://wazirly.com/blog/ai-that-can-see-your-screen/): Gemini, ChatGPT, Copilot, Circle to Search and Wazirly on Android: what each sees, when, and which to use for what.
 - [The best AI assistant for Android in 2026, by what you need](https://wazirly.com/blog/best-ai-assistant-android/): assistants compared by the job, including where Wazirly isn't the right tool.
 - [AI reply generator for texts and WhatsApp](https://wazirly.com/blog/ai-reply-generator/): why generated replies sound robotic and how to get ones that sound like you.
 - [Reply suggestions on Android](https://wazirly.com/blog/reply-suggestions/): Smart Reply in Google Messages, Gmail, the keyboard and WhatsApp, and how to turn them off.
-- [How to set up an auto reply on Android](https://wazirly.com/blog/auto-reply-android/): WhatsApp Business away messages, Gmail's vacation responder, driving and Do Not Disturb replies.
+- [How to set up an auto reply on Android](https://wazirly.com/blog/auto-reply-android/): Android has no built-in auto reply for texts; WhatsApp Business away messages, Gmail's vacation responder and Outlook automatic replies, step by step.
 - [What to reply when you don't know what to say](https://wazirly.com/blog/what-to-reply/): replies for thank you, condolences, how are you, compliments, and common Muslim and Gulf greetings.
 - [Is this link safe?](https://wazirly.com/blog/is-this-link-safe/): read the real address, check a link without opening it, and where to report phishing.
 - [Is this text from my bank real?](https://wazirly.com/blog/bank-text-real-or-scam/): real fraud alerts never ask for a code, PIN or transfer; who to call in six countries.
