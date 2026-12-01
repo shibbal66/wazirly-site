@@ -2,7 +2,7 @@
 
 > Wazirly is a free Android app: a small button that floats over every other app. Tap it and it reads what is on the screen, then helps in plain words: a scam check for a suspicious text or email, three suggested replies in your own tone (full, point-by-point answers to long work messages in Slack, Teams or email), step-by-step "where do I tap" guidance that rings the next button, a summary of a long email or bill, a translation into any of 33 languages, or an answer about what is on the screen or in a picture. Optional family features alert a family member when a parent's Scam check finds strong warning signs. Made by Sharkstack Developments. In early access on Google Play.
 
-Last updated: 30 November 2026 (app version 0.5.8 on Google Play's closed test).
+Last updated: 1 December 2026 (app version 0.6.0 on Google Play's closed test).
 
 Also described as: an AI phone assistant for Android, an on-screen AI assistant, a scam text checker, a scam checker for a parent's Android phone, an AI reply writer for chats, an AI reply writer for Slack and Microsoft Teams on Android, a "where do I tap" guide, a screen summariser, a screen translator for Android, a help button for a parent's phone, a family scam alert app.
 
@@ -27,9 +27,10 @@ Also described as: an AI phone assistant for Android, an on-screen AI assistant,
 - [AI reply writer](https://wazirly.com/reply/): three replies in your tone inside any chat; Shorter, Longer, Warmer, More formal; reply to what you copied; Paste replies for me; reply memory.
 - [Reply to a long message from your boss, in full](https://wazirly.com/reply-to-long-messages/): why a one-line answer to a long Slack or Teams message reads badly, what a good point-by-point reply looks like, and how Wazirly writes one.
 - [Translate any screen into 33 languages](https://wazirly.com/translate/): translate the text on any Android screen without copying it, the 33 languages, and how to switch between them.
-- [Where do I tap?](https://wazirly.com/where-do-i-tap/): step-by-step help in any Android app, and its limits.
+- [Where do I tap?](https://wazirly.com/where-do-i-tap/): step-by-step help in any Android app, and its limits. Since 0.6.0 a phone setting (Wi-Fi, VPN, Bluetooth, sound, location and more) opens on the right Settings page with the steps left there, because Android hides Wazirly inside Settings; the guide stays clear of the button to tap and shows the steps so far.
 - [Put a scam checker on Mum's phone](https://wazirly.com/for-parents/): for the adult child who looks after a parent's Android phone: what it does, the three family features, how setup works, what the family member sees and never sees, what it can't do, and what to do with a code from a parent (#code).
 - [Wazirly vs ChatGPT, Gemini and Copilot](https://wazirly.com/compare/): an on-screen assistant against chat assistants, in one table.
+- [Blog](https://wazirly.com/blog/): plain answers to everyday phone problems for the US, UK, Canada, Australia, the UAE and Saudi Arabia (listed below).
 - [About](https://wazirly.com/about/): who makes Wazirly and why.
 - [Privacy policy](https://wazirly.com/privacy/): what is read, kept, and for how long.
 - [Delete your account](https://wazirly.com/delete-account/): how to delete everything.
@@ -53,6 +54,25 @@ Each guide cites its sources (FTC, FBI IC3, UK Finance, the Canadian Anti-Fraud 
 Where to report, in one line each: US, ReportFraud.ftc.gov and ic3.gov, scam texts to 7726; UK, Report Fraud (reportfraud.police.uk, 0300 123 2040; replaced Action Fraud on 4 December 2025) or Police Scotland 101, texts to 7726, emails to report@phishing.gov.uk, 159 for your bank; Canada, the Canadian Anti-Fraud Centre (reportcyberandfraud.canada.ca, 1-888-495-8501); Australia, Scamwatch and ReportCyber, IDCARE 1800 595 160.
 
 What Wazirly's Scam check does today: on any Android screen, when its button is tapped, it gives one of three results (strong warning signs, some warning signs, no warning signs found) with up to three reasons and one line of advice. It names the kind of scam, the stage it has reached and what to watch for next, and remembers its earlier checks in the same chat on the phone for 30 days. It never says a message is safe. It reads one screen at a time and can't hear phone calls. A warning can end with Call Sam first and Send to Sam for the family contact the person picked (see Family features).
+
+## Blog
+
+Written 1 December 2026; each post links its official sources and names where to report in each country it covers.
+
+- [An AI that can see your screen and help](https://wazirly.com/blog/ai-that-can-see-your-screen/): Gemini, ChatGPT, Copilot and Wazirly on Android: what each sees, when, and which to use for what.
+- [The best AI assistant for Android in 2026, by what you need](https://wazirly.com/blog/best-ai-assistant-android/): assistants compared by the job, including where Wazirly isn't the right tool.
+- [AI reply generator for texts and WhatsApp](https://wazirly.com/blog/ai-reply-generator/): why generated replies sound robotic and how to get ones that sound like you.
+- [Reply suggestions on Android](https://wazirly.com/blog/reply-suggestions/): Smart Reply in Google Messages, Gmail, the keyboard and WhatsApp, and how to turn them off.
+- [How to set up an auto reply on Android](https://wazirly.com/blog/auto-reply-android/): WhatsApp Business away messages, Gmail's vacation responder, driving and Do Not Disturb replies.
+- [What to reply when you don't know what to say](https://wazirly.com/blog/what-to-reply/): replies for thank you, condolences, how are you, compliments, and common Muslim and Gulf greetings.
+- [Is this link safe?](https://wazirly.com/blog/is-this-link-safe/): read the real address, check a link without opening it, and where to report phishing.
+- [Is this text from my bank real?](https://wazirly.com/blog/bank-text-real-or-scam/): real fraud alerts never ask for a code, PIN or transfer; who to call in six countries.
+- [Amazon scam texts, calls and emails](https://wazirly.com/blog/amazon-scam-texts-calls/): the common fakes, how to check in your Amazon account, and how to report them.
+- [How to stop spam texts on Android](https://wazirly.com/blog/stop-spam-texts-android/): spam protection and blocking in Google Messages and Samsung Messages, and where to report spam.
+- [How to block spam calls on Android](https://wazirly.com/blog/block-spam-calls-android/): caller ID and spam filters on Pixel and Samsung, carrier tools and do-not-call registers.
+- [WhatsApp hacked? How to get your account back](https://wazirly.com/blog/whatsapp-hacked/): sign back in, two-step verification, linked devices, warning contacts.
+- [Google Play gift card scams](https://wazirly.com/blog/google-play-gift-card-scams/): no real company or government takes gift cards; what to do in the first hour if you paid.
+- [Scam messages in the UAE and Saudi Arabia](https://wazirly.com/blog/uae-saudi-scam-messages/): fake fines, courier fees, bank and identity-code messages, and the official places to report them.
 
 ## Family features
 
