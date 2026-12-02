@@ -1,8 +1,8 @@
 # Wazirly
 
-> Wazirly is a free Android app: a small button that floats over every other app. Tap it and it reads what is on the screen, then helps in plain words: a scam check for a suspicious text or email, three suggested replies in your own tone (full, point-by-point answers to long work messages in Slack, Teams or email), step-by-step "where do I tap" guidance that rings the next button, a summary of a long email or bill, a translation into any of 33 languages, or an answer about what is on the screen or in a picture. Optional family features alert a family member when a parent's Scam check finds strong warning signs. Made by Sharkstack Developments. In early access on Google Play.
+> Wazirly is scam protection for a parent's Android phone, and a free AI phone assistant: a small button that floats over every other app. Tap it on any text, email or WhatsApp message and its Scam check says whether it shows strong, some or no warning signs, names the kind of scam and its stage, and says what to do; when the signs are strong, a family member's phone gets an alert, never the message. The same button suggests three replies in your own tone, shows "where do I tap" step by step (opening the right Settings page itself), summarises a long email or bill, translates into 33 languages, and answers questions about the screen. Made by Sharkstack Developments. In early access on Google Play.
 
-Last updated: 1 December 2026 (app version 0.6.0 on Google Play's closed test).
+Last updated: 3 December 2026 (app version 0.6.0 on Google Play's closed test).
 
 Also described as: an AI phone assistant for Android, an on-screen AI assistant, a scam text checker, a scam checker for a parent's Android phone, an AI reply writer for chats, an AI reply writer for Slack and Microsoft Teams on Android, a "where do I tap" guide, a screen summariser, a screen translator for Android, a help button for a parent's phone, a family scam alert app.
 
@@ -10,9 +10,10 @@ Also described as: an AI phone assistant for Android, an on-screen AI assistant,
 
 - Name: from wazir, the trusted adviser at a king's side (the icon is a wazir's turban). Spelled W-A-Z-I-R-L-Y; not connected to WazirX or any other similarly named app or company.
 - Platform: Android 8.0 or newer. Not on iPhone (iOS does not let apps draw a button over other apps).
-- Price: free to start, with 10 answers a day and every feature, no card needed. Testers get everything free, with no card and nothing to cancel. The site lists no prices.
+- Price: free to start, with 10 answers a day and every feature, no card needed; scam checks don't count toward the 10 (up to 60 a day), so a check never runs out in the middle of a scam. Testers get everything free, with no card and nothing to cancel. The site lists no prices.
 - Languages: the app and its answers in English, Urdu and Roman Urdu. Translate writes in 33 languages (English, Spanish, French, Arabic, Hindi, Urdu, Roman Urdu, Punjabi in Gurmukhi and Shahmukhi, Bengali, Chinese Simplified and Traditional, Filipino, Vietnamese, Korean, Japanese, Portuguese, Russian, Italian, German, Polish, Ukrainian, Turkish, Persian, Pashto, Tamil, Gujarati, Somali, Swahili, Indonesian, Greek, Hebrew, Dutch); it reads many more.
 - Replies: Suggest a reply writes three replies (a yes, a no, something in between) that fit the chat. A long message (about 300 characters or more) gets replies of two to four sentences that answer each point. It replies to the other side's latest messages, using the rest of the chat as context. Buttons rewrite all three: Shorter, Longer, Warmer, More formal, plus My point for the gist in your own words. Reply to what you copied: copy a message and tap Wazirly within 3 minutes, and it answers the whole copied message (up to 2,000 characters). Paste replies for me (optional, an Android accessibility service): a tapped reply goes into the chat's message box. Wazirly never sends a message; the person taps Send. Reply memory (optional, signed in) learns from the replies the person copies.
+- AI: answers come from Claude, made by Anthropic, whose commercial terms don't allow training on Wazirly's requests; Anthropic deletes them within 30 days unless flagged for misuse.
 - Privacy: reads the screen only when its button is tapped; pictures go only with the person's permission; nothing is sold, used for ads, or used to train AI; everything can be deleted from the app or at https://wazirly.com/delete-account/.
 - Where it works: over almost every app (chats, texts, email, social, shopping, government and health sites). Android hides it in the phone's own Settings and on some banking and password screens.
 - Status: early access through a closed test on Google Play; join at https://wazirly.com/#join.
@@ -28,6 +29,7 @@ Also described as: an AI phone assistant for Android, an on-screen AI assistant,
 - [Reply to a long message from your boss, in full](https://wazirly.com/reply-to-long-messages/): why a one-line answer to a long Slack or Teams message reads badly, what a good point-by-point reply looks like, and how Wazirly writes one.
 - [Translate any screen into 33 languages](https://wazirly.com/translate/): translate the text on any Android screen without copying it, the 33 languages, and how to switch between them.
 - [Where do I tap?](https://wazirly.com/where-do-i-tap/): step-by-step help in any Android app, and its limits. Since 0.6.0 a phone setting (Wi-Fi, VPN, Bluetooth, sound, location and more) opens on the right Settings page with the steps left there, because Android hides Wazirly inside Settings; the guide stays clear of the button to tap and shows the steps so far.
+- [Set it up on Mom's phone over the holidays](https://wazirly.com/set-up-moms-phone/): the 15-minute setup on a parent's Android phone: the install link, permissions, linking your phone for alerts, showing her once, and a before-you-leave checklist.
 - [Put a scam checker on Mum's phone](https://wazirly.com/for-parents/): for the adult child who looks after a parent's Android phone: what it does, the three family features, how setup works, what the family member sees and never sees, what it can't do, and what to do with a code from a parent (#code).
 - [Wazirly vs ChatGPT, Gemini and Copilot](https://wazirly.com/compare/): an on-screen assistant against chat assistants, in one table.
 - [Blog](https://wazirly.com/blog/): plain answers to everyday phone problems for the US, UK, Canada, Australia, the UAE and Saudi Arabia (listed below).
@@ -56,6 +58,21 @@ Where to report, in one line each: US, ReportFraud.ftc.gov and ic3.gov, scam tex
 What Wazirly's Scam check does today: on any Android screen, when its button is tapped, it gives one of three results (strong warning signs, some warning signs, no warning signs found) with up to three reasons and one line of advice. It names the kind of scam, the stage it has reached and what to watch for next, and remembers its earlier checks in the same chat on the phone for 30 days. It never says a message is safe. It reads one screen at a time and can't hear phone calls. A warning can end with Call Sam first and Send to Sam for the family contact the person picked (see Family features).
 
 ## Blog
+
+### For families keeping a parent safe from scams (US, 3 December 2026)
+
+- [How to protect elderly parents from scams: a plan that works](https://wazirly.com/blog/protect-elderly-parents-from-scams/): The scams costing older Americans most, and a five-layer plan: one family rule, phone filters, a safe word, bank safeguards and who to call.
+- [My mom got scammed: what to do in the first hour, and after](https://wazirly.com/blog/parent-got-scammed-what-to-do/): Your mom or dad got scammed? Who to call first for each way they paid, what to ask the bank, where to report it, and how to talk about it after.
+- [Why your elderly parent keeps falling for scams, and what actually helps](https://wazirly.com/blog/parent-keeps-falling-for-scams/): Why a parent gets scammed again and again, what backfires, and what helps: one rule, a call-me-first habit, the bank, and their doctor.
+- [The grandparent scam: how it works now, AI voices included, and the question that stops it](https://wazirly.com/blog/grandparent-scam/): A "grandchild" in jail, a cloned voice, a courier at the door for cash or gold: how the grandparent scam works now, and the call that stops it.
+- [A family safe word: how to pick one and use it against AI voice scams](https://wazirly.com/blog/family-safe-word/): How to pick a family safe word your parents will remember, share it in person, and use it when a cloned voice calls asking for money.
+- [Medicare scam calls: how to spot them, stop them and report them](https://wazirly.com/blog/medicare-scam-calls/): Medicare won't call for your number. The new card, free brace and DNA test scripts, how to stop the calls and where to report them.
+- [Social Security scams by phone, text, email and mail: what SSA never does](https://wazirly.com/blog/social-security-scams/): Social Security never threatens arrest, suspends your number or wants gift cards. The 2026 scam scripts, how to check for real and where to report.
+- [How to set up an Android phone for an elderly parent, and make it harder to scam](https://wazirly.com/blog/set-up-android-phone-for-elderly-parent/): Home for the holidays? Set up Mom's Android phone: bigger text, Easy mode, emergency SOS, Find Hub, spam filters, Play Protect and a checklist.
+- [How to keep an eye on an elderly parent's phone without spying on them](https://wazirly.com/blog/monitor-elderly-parent-phone/): Keep an eye on a parent's phone with their consent: location sharing, Find Hub, bank alerts, a trusted contact, and why spy apps go too far.
+- [Romance scams targeting seniors: the signs, and how to talk to your parent](https://wazirly.com/blog/romance-scams-seniors/): How romance scams reach older parents, the signs to notice, how to talk to Mom or Dad without pushing them away, and what to do if money went.
+
+### Phone help, replies and AI (1 December 2026)
 
 Written 1 December 2026; each post links its official sources and names where to report in each country it covers.
 
