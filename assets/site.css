@@ -99,6 +99,17 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--link); outline-
 
 .card > :last-child { margin-bottom: 0; }
 
+/* A blog post's "Send this to your mom" box: the post's three rules and links to pass it on. */
+.share-box {
+  border: 2px dashed var(--line);
+  border-radius: 16px;
+  padding: 16px 20px;
+  margin: 24px 0;
+}
+
+.share-box > :last-child { margin-bottom: 0; }
+.share-links { display: flex; flex-wrap: wrap; gap: 8px 16px; font-weight: 600; }
+
 .button {
   display: inline-flex;
   align-items: center;
