@@ -59,6 +59,19 @@ What Wazirly's Scam check does today: on any Android screen, when its button is 
 
 ## Blog
 
+### Scams going around right now (US, 3 December 2026)
+
+- [Holiday scams 2026: the 8 to warn your parents about before Christmas](https://wazirly.com/blog/holiday-scams/): Eight holiday scams to warn your parents about, from fake shops and delivery texts to the grandchild call, each with one sign and one rule.
+- [How to talk to your parents about scams (without making them feel foolish)](https://wazirly.com/blog/talk-to-parents-about-scams/): Bring it up with a news story or your own near miss, ask their advice, and agree on five rules together. No lecture, no secret monitoring.
+- [Unpaid toll text? Treat it as a scam. Here's how to tell, and what to do if Mom paid](https://wazirly.com/blog/toll-text-scam/): The unpaid toll text is almost always a scam. How to check a real toll balance, and what to do if Mom already tapped the link or paid.
+- [Clicked a scam link on your phone? What to do in the next 10 minutes](https://wazirly.com/blog/clicked-scam-link/): Tapped a link in a scam text? What to do if you only opened it, typed a password or card number, installed an app or gave a code.
+- [AI voice cloning scams: how to know it's really your family calling](https://wazirly.com/blog/ai-voice-cloning-scam/): A call can sound exactly like your son or grandchild and still be an AI clone. The signs, what to do in the moment, and where to report it.
+- [The "wrong number" text that ends in a crypto scam: how it works](https://wazirly.com/blog/wrong-number-text-scam/): A "wrong number" text can start a scam that ends in fake crypto profits. How it works, and what to do if your parent already sent money.
+- [Zelle, Venmo and Cash App scams: what to do if you sent money](https://wazirly.com/blog/zelle-venmo-cash-app-scams/): No bank asks you to send money to yourself on Zelle. Five payment app scams going around, and what to do right away if money already went.
+- [A job offer by text? How the 'task scam' works and how to spot it](https://wazirly.com/blog/job-offer-text-scam/): A job offer by text or WhatsApp that pays you to rate apps, then asks for a deposit, is a task scam. The signs, and what to do if money went.
+- [Facebook Marketplace scams: 7 tricks and how to buy and sell safely](https://wazirly.com/blog/facebook-marketplace-scams/): A buyer who wants a code, a payment screenshot, a deposit to hold it: 7 Marketplace tricks, how to buy and sell safely, and what to do if scammed.
+- [QR code scams: what to check before you scan](https://wazirly.com/blog/qr-code-scams/): Fake QR codes turn up on parking meters, in letters, packages and emails. How to read the link on Android first, and what to do if Mom paid.
+
 ### For families keeping a parent safe from scams (US, 3 December 2026)
 
 - [How to protect elderly parents from scams: a plan that works](https://wazirly.com/blog/protect-elderly-parents-from-scams/): The scams costing older Americans most, and a five-layer plan: one family rule, phone filters, a safe word, bank safeguards and who to call.
