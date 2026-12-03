@@ -15,7 +15,7 @@
 <main>
 <a class="brand" href="../"><img src="../assets/icon.svg" alt="" width="44" height="44">Wazirly</a>
 <h1>Wazirly Privacy Policy</h1>
-<p class="meta">Last updated: 30 November 2026</p>
+<p class="meta">Last updated: 3 December 2026</p>
 
 <p>Wazirly is an Android app that helps you with whatever is on your screen. You tap a floating button and
 Wazirly reads the screen to explain, translate or suggest what to do. This policy explains what Wazirly
@@ -74,7 +74,9 @@ replies only.</p>
     name you want on the buttons and their phone number, picked through Android's contacts screen (Wazirly can't read
     your other contacts). It is never sent to Wazirly's server. On a Scam check warning, "Call &hellip; first" opens
     your phone app with their number, and "Send to &hellip;" opens your messages app with a text you can read and send
-    yourself. That text says only the result and the kind of scam, never the message you checked;</li>
+    yourself. That text says only the result and the kind of scam, never the message you checked. From version 0.6.1,
+    if a family member's phone is linked, tapping "Send to &hellip;" also shares the warning with it (see
+    <a href="#family-alerts">Family alerts</a>);</li>
   <li>crash reports waiting to be sent (see <a href="#crash-reports">Crash reports</a>).</li>
 </ul>
 <p>While you sign in, it keeps the email you asked a sign-in link for, for up to 24 hours. If reply memory is on
@@ -145,8 +147,8 @@ also search the web when what's on your screen isn't enough (for example a curre
 arranged): the AI writes a short search query and Anthropic's web search runs it. The AI is told never to put personal
 details from your screen, such as names, phone or account numbers, addresses or messages, into a query. The answer
 shows the web pages it used. The features that look at the picture of your screen ("Describe image", "Ask a
-question", "Where do I tap?" and "Suggest a reply" when it can't read a chat's text, for example Urdu script) send
-it only after you agree to it in the app the first time.</p>
+question", "Where do I tap?", and "Suggest a reply" and "Scam check" when they can't read the text, for example Urdu
+script) send it only after you agree to it in the app the first time.</p>
 <ul>
   <li>Requests are not used by Wazirly to build advertising profiles and are not sold.</li>
   <li>Wazirly's server does not store your screen text, text you copied, screenshots, typed or spoken questions, or
@@ -201,27 +203,33 @@ requests (see <a href="#cloud">Cloud features</a>).</p>
 of it.</p>
 
 <h2 id="family-alerts">Family alerts (optional)</h2>
-<p>In versions from 0.5.7, a family member can get alerts from your Wazirly. It starts on your phone: in Profile
-&rarr; Family contact you get a code and give it to up to two people. When they enter it in Wazirly on their phone
-(Profile &rarr; Alerts from family), their phone is linked to yours. A code works once and expires after 24 hours.</p>
-<p>Once a phone is linked:</p>
+<p>In versions from 0.5.7, a family member can see warnings from your Wazirly on their own phone. It starts on your
+phone: in Profile &rarr; Family contact you get a code and give it to up to two people. When they enter it in Wazirly
+on their phone (Profile &rarr; Alerts from family), their phone is linked to yours. A code works once and expires
+after 24 hours.</p>
+<p>From version 0.6.1, nothing goes to a linked phone unless you tap. Once a phone is linked:</p>
 <ul>
-  <li>after each Scam check on your phone, Wazirly's server receives its result (strong, some or no warning signs)
-    and, when the check named them, the kind of scam and the stage it had reached. Never the message, the screen, the
-    app, your contacts or anything you typed. The server counts your checks for the week;</li>
-  <li>when a check finds strong warning signs, each linked phone gets a notification with that result, the kind of
-    scam and its stage, at most once every 10 minutes and 5 times a day. On Sundays it gets how many messages you
-    checked that week and how many had warning signs;</li>
+  <li>when a Scam check finds warning signs and you tap "Send to &hellip;" on it, Wazirly's server receives that
+    check's result (strong or some warning signs) and, when the check named them, the kind of scam and the stage it
+    had reached. Never the message, the screen, the app, your contacts or anything you typed. A check you don't share
+    is not sent, and the server doesn't count your checks;</li>
+  <li>each linked phone then gets a notification that you shared a warning, with that result, the kind of scam and
+    its stage. There is no weekly summary;</li>
   <li>the name and number shown on the linked phone are the ones the family member typed or picked there. They stay
     on their phone and are never sent to Wazirly's server.</li>
 </ul>
+<p>Versions 0.5.7 to 0.6.0 send the result of every Scam check once a phone is linked. Wazirly's server no longer
+acts on those reports: it doesn't keep them, count them or pass them on, and linked phones no longer get a summary
+on Sundays.</p>
 <p>To do this, Wazirly's server keeps: the link between the two phones' Wazirly identifiers (random identifiers,
 which may belong to phones that never signed in), each linked phone's notification token from Firebase Cloud
-Messaging (deleted after 270 days without use), an open code (deleted after 24 hours), and the weekly counts
-(deleted after 8 weeks). Google Firebase delivers the notifications.</p>
-<p>If a phone that used family alerts without an account signs in, its links, code, counts and token move to the
-account, so the alerts carry on. If a phone signs out, the server deletes its notification token for that account
-and the alerts pause on that phone until it signs back in; the links stay.</p>
+Messaging (deleted after 270 days without use), an open code (deleted after 24 hours), and how many warnings you
+shared that day and when you last shared one, so it can limit how often linked phones are notified. Weekly counts
+made by earlier versions are no longer added to, and are deleted 8 weeks after the last check they counted. Google
+Firebase delivers the notifications.</p>
+<p>If a phone that used family alerts without an account signs in, its links, code, any weekly counts left and token
+move to the account, so shared warnings still reach linked phones. If a phone signs out, the server deletes its
+notification token for that account and the alerts pause on that phone until it signs back in; the links stay.</p>
 <p>Either of you can stop it at any time: on your phone in Profile &rarr; Family contact, or on theirs in Profile
 &rarr; Alerts from family. Delete my data and Delete account remove your links, codes, counts and token.</p>
 
@@ -284,8 +292,8 @@ never added to crash reports or to reply memory.</p>
 for Firebase short records of how you use the app. For example: that you opened Suggest a reply, that a reply was
 copied and whether it was the first, second or third, which change button you used, how long an answer took,
 whether something failed, which setup step you reached, which of Scam check's family buttons you tapped (call, text
-or add someone), whether you made or entered a family alerts code or stopped alerts, whether a family alert or Sunday
-summary was shown, whether a risky-message warning was shown or tapped, its first warning sign and whether the tap
+or add someone), whether you made or entered a family alerts code or stopped alerts, whether a family alert was
+shown, whether a risky-message warning was shown or tapped, its first warning sign and whether the tap
 opened the chat or Wazirly, and your Wazirly settings in general terms (plan, answer
 language, whether you're signed in, whether you chose how replies speak for you, whether reply memory is on).
 Google Analytics also records the app version, Android version, phone language, and your country and region, which
