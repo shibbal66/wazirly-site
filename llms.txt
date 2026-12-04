@@ -2,7 +2,7 @@
 
 > Wazirly is scam help for a parent's Android phone, and a free AI phone assistant: a small button that floats over every other app. Tap it on any text, email or WhatsApp message and its Scam check helps spot the warning signs: it says whether the message shows strong, some or no warning signs, names the kind of scam and its stage, and says what to do; a warning ends with one-tap buttons to call or text a family member, and nothing is sent unless the person taps, never the message. The same button suggests three replies in your own tone, shows "where do I tap" step by step (opening the right Settings page itself), summarises a long email or bill, translates into 33 languages, and answers questions about the screen. Made by Sharkstack Developments. In early access on Google Play.
 
-Last updated: 3 December 2026 (app version 0.6.0 on Google Play's closed test).
+Last updated: 5 December 2026 (app version 0.6.0 on Google Play's closed test).
 
 Also described as: an AI phone assistant for Android, an on-screen AI assistant, a scam text checker, a scam checker for a parent's Android phone, an AI reply writer for chats, an AI reply writer for Slack and Microsoft Teams on Android, a "where do I tap" guide, a screen summariser, a screen translator for Android, a help button for a parent's phone, a scam help app for families.
 
@@ -58,6 +58,20 @@ Where to report, in one line each: US, ReportFraud.ftc.gov and ic3.gov, scam tex
 What Wazirly's Scam check does today: on any Android screen, when its button is tapped, it gives one of three results (strong warning signs, some warning signs, no warning signs found) with up to three reasons and one line of advice. It names the kind of scam, the stage it has reached and what to watch for next, and remembers its earlier checks in the same chat on the phone for 30 days. It never says a message is safe. It reads one screen at a time and can't hear phone calls. A warning can end with Call Sam first and Send to Sam for the family contact the person picked (see Family features).
 
 ## Blog
+
+### In the news: scams and AI this week (US, 5 December 2026)
+
+- [Did AI break RSA encryption? What actually happened, and what it means for your bank and phone](https://wazirly.com/blog/did-ai-break-rsa-encryption/): No one has shown AI broke RSA as of December 4, 2026. What Anthropic found, what US agencies said, and the scams riding the scary headlines.
+- [Fake celebrity ads on Facebook and Instagram: what the EU found, and how to spot one](https://wazirly.com/blog/meta-scam-ads/): The EU preliminarily found Meta failed to stop scam ads faking celebrities. What they look like in the US, the rule for Mom, and how to report one.
+- [A deepfake Elon Musk livestream promised to double your crypto. It's a scam, every time](https://wazirly.com/blog/deepfake-elon-musk-crypto-scam/): A deepfake Elon Musk livestream promised to double crypto. How these giveaways work, how to report one, and what to do if Mom sent some.
+- [Google Messages has a new scam protection mode: how to turn it on for your parent](https://wazirly.com/blog/google-messages-scam-protection/): Google Messages' new Enhanced protection uses Gemini to flag scam texts. How to turn it on for Mom, which phones get it, and its limits.
+- [Scam texts don't have typos anymore. Here's what still gives them away](https://wazirly.com/blog/scam-texts-no-typos/): Scam texts can have perfect spelling now, and the FBI says the typo test no longer works. Here is what still gives a scam away, and how to check.
+- [Deepfake video call scams: when a familiar face asks for money](https://wazirly.com/blog/deepfake-video-call-scam/): A deepfake on a video call cost one company $190,000. Why a face on screen proves nothing now, and the call-back rule that still works.
+- [The fake FTC call that threatens to shut off your phone number](https://wazirly.com/blog/fake-ftc-call/): A fake FTC caller says your phone number is tied to scams and will be shut off. How the call goes, what the real FTC never does, and what to do.
+- [Family Dollar settlement: how to claim the $5 gift card, and how to spot a fake claim site](https://wazirly.com/blog/family-dollar-settlement/): The FTC's Family Dollar settlement: who can get the $5 gift card, how to claim it by May 31, 2027, and how to spot a fake claim site.
+- [Letting AI do your holiday shopping? What to check before it buys](https://wazirly.com/blog/ai-shopping-assistant-safety/): AI assistants can now buy gifts for you. Six checks before one does, the fake shops AI answers can point to, and simple rules for Mom.
+- [Amazon pulled most AI toys: what grandparents should know before buying one this Christmas](https://wazirly.com/blog/ai-toys-christmas/): Amazon pulled most AI chatbot toys after failed safety tests. What to ask before Mom buys one for the grandkids, and how to skip fake toy deals.
+- [Donating this December? How to tell a real charity from a scam](https://wazirly.com/blog/charity-scams-holidays/): After the FTC and FBI warnings on Giving Tuesday: how to check a charity in five minutes, give safely, and what to do if Mom gave to a fake.
 
 ### Scams going around right now (US, 3 December 2026)
 
