@@ -2,7 +2,7 @@
 
 > Wazirly is scam help for a parent's Android phone, and a free AI phone assistant: a small button that floats over every other app. Tap it on any text, email or WhatsApp message and its Scam check helps spot the warning signs: it says whether the message shows strong, some or no warning signs, names the kind of scam and its stage, and says what to do; a warning ends with one-tap buttons to call or text a family member, and nothing is sent unless the person taps, never the message. The same button suggests three replies in your own tone, shows "where do I tap" step by step (opening the right Settings page itself), summarises a long email or bill, translates into 33 languages, and answers questions about the screen. Made by Sharkstack Developments. In early access on Google Play.
 
-Last updated: 5 December 2026 (app version 0.6.0 on Google Play's closed test).
+Last updated: 7 December 2026 (app version 0.6.0 on Google Play's closed test).
 
 Also described as: an AI phone assistant for Android, an on-screen AI assistant, a scam text checker, a scam checker for a parent's Android phone, an AI reply writer for chats, an AI reply writer for Slack and Microsoft Teams on Android, a "where do I tap" guide, a screen summariser, a screen translator for Android, a help button for a parent's phone, a scam help app for families.
 
@@ -59,8 +59,18 @@ What Wazirly's Scam check does today: on any Android screen, when its button is 
 
 ## Blog
 
-### In the news: scams and AI this week (US, 5 December 2026)
+### In the news: scams and AI (US, 5 to 7 December 2026)
 
+- [ChatGPT's agents can now sign in with your passwords. Should your parent let them?](https://wazirly.com/blog/ai-agent-passwords/): ChatGPT's dots can now sign in with saved passwords and buy with approval. Four rules for your parent, and the scams that ride on it.
+- [How to update your parent's Android phone, and why this month's AI encryption news makes it matter](https://wazirly.com/blog/update-android-phone/): The fix for this month's AI encryption news is updates. How to update a parent's Android phone, Chrome and apps, and spot fake update scams.
+- [Android's scam call protections: what's new and how to check they're on for your parent](https://wazirly.com/blog/android-scam-call-protections/): Android now blocks risky settings during calls with strangers and flags fake calls. What each protection does, and how to check Mom's phone.
+- [ChatGPT now has a Tax Checkup. Can your parent use AI for taxes, and how do you avoid IRS scams?](https://wazirly.com/blog/ai-tax-help-irs-scams/): ChatGPT's new Tax Checkup can help your parent get ready for taxes. What to keep out of the chat, the IRS scams to expect, and the IP PIN step.
+- [Scam phone numbers are showing up in AI search answers: how to find the real one for your parent](https://wazirly.com/blog/ai-search-scam-phone-numbers/): Scammers plant fake support numbers that AI answers repeat. Where to find the real bank, airline or Amazon number, and what to do if Mom called one.
+- [Fake online stores built with AI look real this holiday season: how to check one before Mom orders](https://wazirly.com/blog/fake-online-stores-ai/): In one 2026 analysis, 74% of scam stores used AI-made content. A five-minute check to tell if a shopping site is real before Mom orders.
+- [Deepfake doctor ads: is that video selling a cure for memory loss or diabetes real?](https://wazirly.com/blog/deepfake-doctor-ads/): Videos of doctors or celebrities selling cures for memory loss or diabetes are often AI fakes. How to spot one, and what to do if Mom already ordered.
+- [Fund recovery scams: when a fake FBI agent or lawyer offers to get Mom's money back](https://wazirly.com/blog/fund-recovery-scam/): After a scam, a fake FBI agent, FTC official or lawyer may offer to get Mom's money back for a fee. No real agency charges. What to do instead.
+- [Your parent started using ChatGPT or Gemini: what to tell them first](https://wazirly.com/blog/parent-using-ai-chatbot/): Your parent is trying ChatGPT or Gemini? Five rules to agree on first, the privacy settings to change together, and what research says on loneliness.
+- [Fake ChatGPT, Gemini and Claude apps: how to tell the real one, and what to do if your parent installed a fake](https://wazirly.com/blog/fake-ai-apps/): Fake ChatGPT, Gemini and Claude apps are a common malware lure. How to check the real developer on Google Play, and what to do if Mom installed one.
 - [Did AI break RSA encryption? What actually happened, and what it means for your bank and phone](https://wazirly.com/blog/did-ai-break-rsa-encryption/): No one has shown AI broke RSA as of December 4, 2026. What Anthropic found, what US agencies said, and the scams riding the scary headlines.
 - [Fake celebrity ads on Facebook and Instagram: what the EU found, and how to spot one](https://wazirly.com/blog/meta-scam-ads/): The EU preliminarily found Meta failed to stop scam ads faking celebrities. What they look like in the US, the rule for Mom, and how to report one.
 - [A deepfake Elon Musk livestream promised to double your crypto. It's a scam, every time](https://wazirly.com/blog/deepfake-elon-musk-crypto-scam/): A deepfake Elon Musk livestream promised to double crypto. How these giveaways work, how to report one, and what to do if Mom sent some.
