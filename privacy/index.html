@@ -15,7 +15,7 @@
 <main>
 <a class="brand" href="../"><img src="../assets/icon.svg" alt="" width="44" height="44">Wazirly</a>
 <h1>Wazirly Privacy Policy</h1>
-<p class="meta">Last updated: 3 December 2026</p>
+<p class="meta">Last updated: 8 December 2026</p>
 
 <p>Wazirly is an Android app that helps you with whatever is on your screen. You tap a floating button and
 Wazirly reads the screen to explain, translate or suggest what to do. This policy explains what Wazirly
@@ -142,7 +142,10 @@ themselves), your phone's country, as set in its language and region settings (n
 the same chat before, Scam check's record of it: the earlier results, kinds of scam, stages and signs, and how many
 days ago they were. It never sends the chat's name or number for this.</p>
 <p>The server passes the request to Anthropic, the AI provider that produces the answer on Wazirly's behalf, and
-sends the answer back to you. In versions from 0.5.3, a Premium answer to "Ask a question" or "Where do I tap?" may
+sends the answer back to you. If Wazirly's Anthropic account runs out of credit, the server sends the same request to
+OpenAI instead (its GPT-6 Luna model) until Anthropic can answer again. OpenAI is used only for this, and its answers
+don't search the web. In versions from 0.6.2, a Scam check that OpenAI answered says "Written by AI (OpenAI GPT)";
+earlier versions always say Claude. In versions from 0.5.3, a Premium answer to "Ask a question" or "Where do I tap?" may
 also search the web when what's on your screen isn't enough (for example a current price, or how an app's menus are
 arranged): the AI writes a short search query and Anthropic's web search runs it. The AI is told never to put personal
 details from your screen, such as names, phone or account numbers, addresses or messages, into a query. The answer
@@ -171,6 +174,10 @@ script) send it only after you agree to it in the app the first time.</p>
     to 2 years) or the law requires keeping them longer. See
     <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic's
     data retention policy</a>.</li>
+  <li>Data sent to OpenAI's API isn't used to train OpenAI's models. OpenAI keeps abuse monitoring logs, which may
+    contain requests and answers, for up to 30 days, unless the law requires keeping them longer. Wazirly asks OpenAI
+    not to store the answer for later use (its "store" setting is off). See
+    <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI's data controls</a>.</li>
 </ul>
 <p>Wazirly tells you in the app when a feature uses the cloud. If you do not use cloud features, nothing
 from your screen leaves your phone.</p>
@@ -190,8 +197,8 @@ the United States):</p>
 </ul>
 <p>It never keeps the rest of the chat, the other person's messages, screenshots, phone numbers, or anything from
 an answer that showed a safety warning. Nothing is saved while memory is off or paused.</p>
-<p>Your memory is sent with "Suggest a reply" requests to the AI provider, Anthropic, under the same terms as other
-requests (see <a href="#cloud">Cloud features</a>).</p>
+<p>Your memory is sent with "Suggest a reply" requests to the AI provider, Anthropic (or OpenAI when it stands in),
+under the same terms as other requests (see <a href="#cloud">Cloud features</a>).</p>
 <p>How long it's kept:</p>
 <ul>
   <li>each saved reply, up to 180 days;</li>
@@ -383,7 +390,8 @@ your consent first. This policy will be updated before ads are added.</p>
 
 <h2 id="sharing">Sharing</h2>
 <p>Wazirly does not sell or rent your information. It shares information only with the service providers
-described above (Google Cloud to run Wazirly's server, Anthropic to answer your requests, Google Firebase
+described above (Google Cloud to run Wazirly's server, Anthropic to answer your requests, OpenAI to answer them only
+when Anthropic can't because Wazirly's credit has run out, Google Firebase
 Authentication to sign you in, Resend to send sign-in emails, Google Play for purchases, Google Firebase Crashlytics for
 crash reports, and Google Analytics for Firebase, for usage statistics, only if you agree), or when required by
 law.</p>
@@ -419,7 +427,7 @@ news of Wazirly's launch for your phone, and to count how many people are waitin
     Delete my data.</li>
 </ul>
 <p><strong>Transfers.</strong> Google (Firebase and Cloud), Anthropic and Resend process data in the United States
-and, for Resend's email sending, in Japan. Where
+and, for Resend's email sending, in Japan. OpenAI, when it answers, may process data outside your country. Where
 EU or UK law requires it, these transfers rely on the providers' standard contractual clauses or, where the
 provider is certified, the EU–US Data Privacy Framework and its UK extension.</p>
 <p><strong>Your rights.</strong> You can ask for access to, correction of, deletion of, or a copy of your data, ask
